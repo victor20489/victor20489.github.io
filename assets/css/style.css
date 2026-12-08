@@ -466,25 +466,6 @@ footer p {
     .skills-table {
         grid-template-columns: 1fr !important;
     }
-}
-/* Tall oval frame so the whole head fits */
-.profile-photo {
-    width: 280px !important;
-    height: 420px !important;
-    border-radius: 50% / 42% !important;
-    object-fit: cover !important;
-    object-position: center 25% !important;
 
-
-}
-/* Profile photo on phones */
-@media (max-width: 768px) {
-    .profile-photo {
-        width: 240px !important;
-        height: 360px !important;
-        max-width: none !important;
-        flex-shrink: 0 !important;
-        object-fit: cover !important;
-        object-position: center 15% !important;
     }
-}
+
