@@ -470,9 +470,9 @@ footer p {
 /* Tall oval frame so the whole head fits */
 .profile-photo {
     width: 280px !important;
-    height: 380px !important;
+    height: 420px !important;
     border-radius: 50% !important;
     object-fit: cover !important;
-    object-position: center 40% !important;
+    object-position: center 25% !important;
 
 }
