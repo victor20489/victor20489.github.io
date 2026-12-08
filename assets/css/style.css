@@ -471,9 +471,10 @@ footer p {
 .profile-photo {
     width: 280px !important;
     height: 420px !important;
-    border-radius: 50% !important;
+    border-radius: 50% / 42% !important;
     object-fit: cover !important;
     object-position: center 25% !important;
+
 
 }
 /* Profile photo on phones */
