@@ -467,8 +467,12 @@ footer p {
         grid-template-columns: 1fr !important;
     }
 }
-/* Keep the profile photo from stretching and center the face in the circle */
+/* Tall oval frame so the whole head fits */
 .profile-photo {
+    width: 280px !important;
+    height: 380px !important;
+    border-radius: 50% !important;
     object-fit: cover !important;
-    object-position: center 35% !important;
+    object-position: center 40% !important;
+
 }
