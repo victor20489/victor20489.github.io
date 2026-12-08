@@ -1,61 +1,37 @@
-# [Your Name] - Data Analysis Portfolio
+# Victor Ezeanyim - Data & BI Analyst Portfolio
 
-Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
+Welcome! I'm a data analyst and electrical engineering graduate (University of Nigeria, Nsukka, 2024) specializing in Excel, SQL and Power BI. I turn raw data into clear dashboards and insights people can act on.
 
-## About This Portfolio Template
+**Live site:** https://victor20489.github.io
 
-This portfolio is designed to demonstrate skills in:
+## About This Portfolio
+
+This portfolio demonstrates my skills in:
 - Data visualization and storytelling
-- Data modeling and analysis
+- Data cleaning, preparation and analysis
 - Creating interactive, professional dashboards
 - Transforming complex data into actionable insights
 
 ## 🚀 Projects
 
-This template is set up to showcase your best work. You can easily customize the project cards in the `index.html` file.
+### [The Cost of Failed Transactions](https://github.com/victor20489/Cost-of-failed-transactions)
+*MySQL, Power BI.* Analysed payment data to find how much revenue comes from failed transactions. 90.1% of revenue came from failed-transaction fees, and card payments failed over 90% of the time versus about 2.5% for bank transfers, pointing to a card gateway problem rather than customer behavior.
 
-### Project Title One
-*A brief description of your project, the tools used, and the key insights derived.*
+### [Smoking Health Risk Analysis](https://github.com/victor20489/smoking-health-risk-dashboard)
+*Power BI.* A dashboard covering 193 patients that compares smoking habits, cholesterol and hypertension risk across age groups and genders, with organ views for the heart, kidney, liver and lungs.
 
-### Project Title Two
-*A brief description of your project, the tools used, and the key insights derived.*
-
-### Project Title Three
-*A brief description of your project, the tools used, and the key insights derived.*
-
+### [E-Commerce Sales Analysis](https://github.com/victor20489/sql-ecommerce-sales-analysis)
+*SQL.* Uncovering e-commerce sales trends, category performance and product cost insights with SQL.
 
 ## 🛠️ Skills
 
-Update the `index.html` file to reflect your personal technical skillset. The template is organized into key categories:
+- **Data Visualization**: Power BI, dashboard design, data storytelling
+- **Data Analysis**: SQL (MySQL), Excel, exploratory data analysis, statistical analysis
+- **Data Preparation**: Data cleaning, joins and views, multi-currency conversion
+- **Tools**: GitHub, Canva
 
-- **Data Visualization**: Power BI, Tableau, Matplotlib, etc.
-- **Data Analysis**: SQL, Python (Pandas), R, Excel, etc.
-- **Data Modeling**: Power Query, DAX, Star Schema Design, etc.
-- **Tools**: List any other relevant tools like Power BI Service, specific cloud platforms, etc.
+## 📬 Contact
 
-## 💡 How to Use This Template
-
-Creating your own portfolio from this template is a simple, four-step process.
-
-### 1. Create a New Repository from this Template
-Click the green **"Use this template"** button at the top of this repository page, then select **"Create a new repository"**.
-
-### 2. Name Your Repository for GitHub Pages
-This is the most important step. To turn your portfolio into a live website, you **must** name your new repository in the following format:
-`your-username.github.io`
-*(Replace `your-username` with your actual GitHub username.)*
-
-### 3. Customize Your Portfolio
-Open the `index.html` file and begin personalizing it. The file contains helpful `<!--💡UPDATE: ... -->` comments to guide you on where to change:
-- Your name and title
-- Social media links
-- The "About Me" section
-- Your project titles, descriptions, and links
-- Your list of skills
-
-### 4. Add Your Files
-- Upload your profile photo and project preview images to the `assets/images/` folder.
-- Upload your CV (e.g., in PDF format) to the `assets/` folder.
-- Create your favicon and add it to the root folder.
-
-Once you commit your changes, your new portfolio website will be live at `https://your-username.github.io` within a few minutes!
+- Email: Ezeanyimvictor@gmail.com
+- Phone: +234 8147708387
+- GitHub: [victor20489](https://github.com/victor20489)
