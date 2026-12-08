@@ -457,3 +457,13 @@ footer p {
         padding-bottom: 30px;
     }
 }
+/* Stack project cards one per row on phones and small tablets */
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+    .skills-table {
+        grid-template-columns: 1fr !important;
+    }
+}
