@@ -467,3 +467,8 @@ footer p {
         grid-template-columns: 1fr !important;
     }
 }
+/* Keep the profile photo from stretching and center the face in the circle */
+.profile-photo {
+    object-fit: cover !important;
+    object-position: center 35% !important;
+}
